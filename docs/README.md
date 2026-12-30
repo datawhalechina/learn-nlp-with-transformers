@@ -1,3 +1,6 @@
+> [!WARNING]
+> 本项目已归档（Archived），内容已过时。不建议作为新知识学习，仅可作为历史资料参考。感谢作者曾经的辛勤付出。
+
 # 基于transformers的自然语言处理(NLP)入门
 Natural Language Processing with transformers.
 本项目面向的对象是：
